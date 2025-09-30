@@ -1,0 +1,909 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Folk Residency — Prototype</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- INSERT the components from the steps below INTO the BODY in order -->
+   <header class="site-header fixed-top">
+  <nav class="navbar navbar-expand-lg" style="background:linear-gradient(45deg, #1f4a92, #040d2f);">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="img/header/logo/logo-vrindavan.png  " alt="logo" style="height:52px;border-radius:6px;">
+      </a>
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+        <img src="img/header/logo/logo-shrila.png" alt="logo" style="height:42px;border-radius:6px;">
+      </a>
+      <div class="align-items-center gap-2" id="hide">
+
+          <a class="btn btn-sm" href="#" style="background:#fff;color:#010727;border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:6px 18px;">
+            <i class="fa fa-phone"></i>
+          </a>
+                    <button class="btn btn-sm" style="background:#e03131;color:#fff;border-radius:20px;padding:6px 14px;">Donate</button>
+        </div>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      
+    </div>
+  </nav>
+
+  <nav class="navbar navbar-expand-lg" style="background:#010727">
+    <div class="container-fluid px-4">
+      
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0" id="manrope">
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#Home">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#social">Social Initiatives</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#patrons">Patrons Corner</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#blogs">Blogs</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#pilgrimages">Pilgrimages</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#youth">Youth Programs</a></li>
+          <li class="nav-item"><a class="nav-link text-white px-3" href="#donate">Donate</a></li>
+        </ul>
+        
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="mb-0">
+  <div class="container-fluid px-0">
+    <div class="hero-media position-relative" >
+      <button class="border-0 bg-transparent btn btn-light p-3 play-video" data-bs-toggle="modal" data-bs-target="#videoModal" style="position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);">
+        <img src="img/residency/pause.png" alt="" height="60px">
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5" style="background:linear-gradient(180deg,var(--accent), #0f4a63);">
+  <div class="container text-center text-white ">
+    <h2 class="section-title">About Folk Residency</h2>
+    <p id="manrope">
+      Imagine a place where tranquility meets spiritual awakening a residency <br>
+      that serves as a beacon of light and learning. That's what we've created. <br>
+      Our facility is not just a place to stay; it's a community where souls <br>
+      connect, learn, and grow together, inspired by the teachings of the <br>
+      Bhagavad Gita. It's a safe, nurturing environment that encourages <br>
+      introspection, meditation, and the pursuit of wisdom.
+    </p>
+    <p id="manrope" style="max-width:880px;margin:30px auto;color:rgba(255,255,255,0.92);font-size:12px;line-height:1.6;">
+      Hare Krishna Hare Krishna Krishna Krishna Hare Hare <br>
+      Hare Rama Hare Rama Rama Rama Hare Hare
+    </p>
+
+  </div>
+</section>
+
+<!-- Video Modal -->
+<div class="modal fade" id="videoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-dark">
+      <div class="modal-body p-0">
+        <!-- Local video player -->
+        <video id="modalVideo" class="w-100" controls>
+          <source src="img/residency/video.mp4" type="video/mp4">
+          <source src="img/residency/video.mp4" type="video/webm">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="modal-footer border-0">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- IMAGE MODAL (Lightbox with Prev/Next) -->
+  <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content bg-transparent border-0">
+      <div class="modal-body p-0 text-center position-relative">
+        
+        <!-- Image wrapper (relative for positioning the close button) -->
+        <div class="d-inline-block position-relative">
+          <img id="modalImage" src="" class="img-fluid rounded" alt="Gallery image" >
+          
+          <!-- Close button (top-right of the image) -->
+          <button type="button" 
+                  class="btn-close position-absolute" 
+                  style="top:10px; right:10px; background-color:#fff; --bs-btn-close-color:#000;" 
+                  data-bs-dismiss="modal" 
+                  aria-label="Close"></button>
+        </div>
+
+        <!-- Prev & Next arrows -->
+        <button class="nav-arrow prev" id="modalPrev" aria-label="Previous">
+          <i class="fa fa-chevron-left"></i>
+        </button>
+        <button class="nav-arrow next" id="modalNext" aria-label="Next">
+          <i class="fa fa-chevron-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<section id="residencies" class="py-5">
+  <div class="container">
+
+    <!-- Residency - example: Noida -->
+    <div class="residency-block mb-5">
+      <div class="d-flex justify-content-between align-items-start mb-3">
+        <div>
+          <h4 id="Merriweather" style="margin-bottom:4px;">Folk Residency - Noida</h4>
+          <div id="manrope" style="color:var(--muted);">Hare Krishna Movement, A-44 Sector 72, Noida - 201301</div>
+        </div>
+        
+      </div>
+
+      <!-- gallery wrapper -->
+<div class="position-relative">
+  <!-- Prev button -->
+  <button class="gallery-btn prev" data-target="gallery-noida" aria-label="prev">
+    <i class="fa fa-chevron-left"></i>
+  </button>
+
+  <!-- Gallery container -->
+  <div id="gallery-noida" class="gallery d-flex gap-3 overflow-hidden no-scrollbar pb-2">
+    
+    <!-- VIDEO ITEM -->
+    <div class="gallery-item border-0 card p-2">
+      <div class="position-relative">
+        <img src="img/residency/1.png" class="card-img" alt="Video Thumbnail">
+        <button class="border-0 bg-transparent btn btn-light p-3 play-video"
+                data-bs-toggle="modal" 
+                data-bs-target="#videoModal"
+                style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height: 100%;width: 100%;">
+          <img src="img/residency/pause.png" alt="Play" height="60px">
+        </button>
+      </div>
+    </div>
+
+    <!-- IMAGE ITEM 1 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 1"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')">
+    </div>
+
+    <!-- IMAGE ITEM 2 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')">
+    </div>
+
+    <!-- IMAGE ITEM 3 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')">
+    </div>
+    <!-- IMAGE ITEM 4 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')">
+    </div>
+
+    <!-- IMAGE ITEM 5 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')">
+    </div>
+  </div>
+
+  <!-- Next button -->
+  <button class="gallery-btn next" data-target="gallery-noida" aria-label="next">
+    <i class="fa fa-chevron-right"></i>
+  </button>
+  <div class="d-flex justify-content-end gap-2">
+          <a href="https://maps.app.goo.gl/DRqNBEKbJ5WbSCX67" target="_blank">
+          <button id="sourcecode-bold" class="btn btn-sm" style="background:#1b3c53;color:#fff;border-radius:20px;padding:8px 18px;">Locate Us</button>
+          </a>
+        </div>
+</div>
+      </div>
+  <div class="residency-block mb-5">
+    <!-- amenities -->
+       <div class="col-md-4 mb-3">
+        <span id="#Merriweather" style="background: #1b3c53;color:#fff;margin-top:12px;font-size:34px ;padding: 5px 60px;border-radius: 0 15px 15px 0px;">Amenities</span>
+      </div>
+      
+      </div>
+      <div class="container">
+        <div class="amenities-row m-4 mt-4 d-flex flex-wrap gap-3 justify-content-between align-items-center">
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/1.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Meditation <br> Hall</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/2.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Saatvik <br> Meal</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/3.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Washing <br> Machine</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/4.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Comfortable <br> AC rooms</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/5.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">High Speed <br> Wi-Fi</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/6.png" alt="Meditation Hall"></div>
+          <small id="sourcecode-semibold">Peaceful <br> Environment</small>
+        </div>
+      </div>
+
+      <!-- CTAs -->
+      <div  class="mt-3  d-flex justify-content-end gap-4">
+        <a href="#" id="sourcecode-medium" class="btn btn-sm" style="background:var(--cta-green);color:#fff;border-radius:20px;padding:8px 18px;">WhatsApp</a>
+        <a href="tel:+919999999999" id="sourcecode-medium" class="btn btn-sm btn-outline-dark" style="border-radius:20px;padding:8px 18px;background: #1b3c53;color: #fff;">Call Us</a>
+      </div>
+      </div>
+     
+</section>
+
+
+
+<section id="residencies" class="py-5" style="background: #1b3c53;">
+  <div class="container">
+
+    <!-- Residency - example: Gurugram -->
+    <div class="residency-block mb-5">
+      <div class="d-flex justify-content-between align-items-start mb-3">
+        <div>
+          <h4 id="Merriweather" style="color:#fff;font-weight:700;margin-bottom:4px;">Folk Residency - Gurugram</h4>
+          <div id="manrope" style="color:#fff;">T23/11, DLF Phase 3, Sector 24, Gurugram, Haryana - 122022</div>
+        </div>
+        
+      </div>
+
+      <!-- gallery wrapper -->
+<div class="position-relative">
+  <!-- Prev button -->
+  <button class="gallery-btn prev" data-target="gallery-gurugram" aria-label="prev" style="background: #fff;">
+    <i class="fa fa-chevron-left" style="color: #1b3c53;"></i>
+  </button>
+
+  <!-- Gallery container -->
+  <div id="gallery-gurugram" class="gallery d-flex gap-3 overflow-hidden no-scrollbar pb-2">
+    
+    <!-- VIDEO ITEM -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <div class="position-relative" >
+        <img src="img/residency/1.png" class="card-img" alt="Video Thumbnail" style="border-color: #fff;">
+        <button class="border-0 bg-transparent btn btn-light p-3 play-video"
+                data-bs-toggle="modal" 
+                data-bs-target="#videoModal"
+                style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height: 100%;width: 100%;">
+          <img src="img/residency/pause.png" alt="Play" height="60px">
+        </button>
+      </div>
+    </div>
+
+    <!-- IMAGE ITEM 1 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 1"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')" style="border-color: #fff;">
+    </div>
+
+    <!-- IMAGE ITEM 2 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')" style="border-color: #fff;">
+    </div>
+
+    <!-- IMAGE ITEM 3 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')" style="border-color: #fff;">
+    </div>
+    <!-- IMAGE ITEM 4 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')" style="border-color: #fff;">
+    </div>
+
+    <!-- IMAGE ITEM 5 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')" style="border-color: #fff;">
+    </div>
+  </div>
+
+  <!-- Next button -->
+  <button class="gallery-btn next" data-target="gallery-gurugram" aria-label="next" style="background: #fff;">
+    <i class="fa fa-chevron-right" style="color: #1b3c53;"></i>
+  </button>
+  <div class="d-flex justify-content-end gap-2">
+          <a href="https://maps.app.goo.gl/DRqNBEKbJ5WbSCX67" target="_blank">
+          <button id="sourcecode-bold" class="btn btn-sm" style="background:#fff;color:#1b3c53;border-radius:20px;padding:8px 18px;">Locate Us</button>
+          </a>
+        </div>
+</div>
+      </div>
+  <div class="residency-block mb-5">
+    <!-- amenities -->
+       <div class="col-md-4 mb-3">
+        <span id="#Merriweather" style="background: #fff;color:#1b3c53;margin-top:12px;font-size:34px ;padding: 5px 60px;border-radius: 0 15px 15px 0px;">Amenities</span>
+      </div>
+      
+      </div>
+      <div class="container" id="sourcecode-semibold">
+        <div class="amenities-row m-4 mt-4 d-flex flex-wrap gap-3 justify-content-between align-items-center">
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/1.png" alt="Meditation Hall" ></div>
+          <small id="blue">Meditation <br> Hall</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/2.png" alt="Meditation Hall" ></div>
+          <small id="blue">Saatvik <br> Meal</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/3.png" alt="Meditation Hall" ></div>
+          <small id="blue">Washing <br> Machine</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/4.png" alt="Meditation Hall" ></div>
+          <small id="blue">Comfortable <br> AC rooms</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/5.png" alt="Meditation Hall" ></div>
+          <small id="blue">High Speed <br> Wi-Fi</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/6.png" alt="Meditation Hall"></div>
+          <small id="blue">Peaceful <br> Environment</small>
+        </div>
+      </div>
+
+      <!-- CTAs -->
+      <div class="mt-3  d-flex justify-content-end gap-4" id="sourcecode-medium">
+        <a href="#" class="btn btn-sm" style="background:var(--cta-green);color:#fff;border-radius:20px;padding:8px 18px;">WhatsApp</a>
+        <a href="tel:+919999999999"  class="btn btn-sm btn-outline-dark" style="border-radius:20px;padding:8px 18px;background: #fff;">Call Us</a>
+      </div>
+      </div>
+     
+</section>
+
+<section id="residencies" class="py-5">
+  <div class="container">
+
+    <!-- Residency - example: Delhi -->
+    <div class="residency-block mb-5">
+      <div class="d-flex justify-content-between align-items-start mb-3">
+        <div>
+          <h4 id="Merriweather" style="margin-bottom:4px;">Folk Residency - Delhi</h4>
+          <div id="manrope" style="color:var(--muted);">5/6 Roop Nagar, Block 5, Delhi - 110007</div>
+        </div>
+        
+      </div>
+
+      <!-- gallery wrapper -->
+<div class="position-relative">
+  <!-- Prev button -->
+  <button class="gallery-btn prev" data-target="gallery-delhi" aria-label="prev">
+    <i class="fa fa-chevron-left"></i>
+  </button>
+
+  <!-- Gallery container -->
+  <div id="gallery-delhi" class="gallery d-flex gap-3 overflow-hidden no-scrollbar pb-2">
+    
+    <!-- VIDEO ITEM -->
+    <div class="gallery-item border-0 card p-2">
+      <div class="position-relative">
+        <img src="img/residency/1.png" class="card-img" alt="Video Thumbnail">
+        <button class="border-0 bg-transparent btn btn-light p-3 play-video"
+                data-bs-toggle="modal" 
+                data-bs-target="#videoModal"
+                style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height: 100%;width: 100%;">
+          <img src="img/residency/pause.png" alt="Play" height="60px">
+        </button>
+      </div>
+    </div>
+
+    <!-- IMAGE ITEM 1 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 1"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')">
+    </div>
+
+    <!-- IMAGE ITEM 2 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')">
+    </div>
+
+    <!-- IMAGE ITEM 3 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')">
+    </div>
+    <!-- IMAGE ITEM 4 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')">
+    </div>
+
+    <!-- IMAGE ITEM 5 -->
+    <div class="gallery-item border-0 card p-2">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')">
+    </div>
+  </div>
+
+  <!-- Next button -->
+  <button class="gallery-btn next" data-target="gallery-delhi" aria-label="next">
+    <i class="fa fa-chevron-right"></i>
+  </button>
+  <div class="d-flex justify-content-end gap-2">
+          <a href="https://maps.app.goo.gl/DRqNBEKbJ5WbSCX67" target="_blank">
+          <button id="sourcecode-bold" class="btn btn-sm" style="background:#1b3c53;color:#fff;border-radius:20px;padding:8px 18px;">Locate Us</button>
+          </a>
+        </div>
+</div>
+      </div>
+  <div class="residency-block mb-5">
+    <!-- amenities -->
+       <div class="col-md-4 mb-3">
+        <span id="#Merriweather" style="background: #1b3c53;color:#fff;margin-top:12px;font-size:34px ;padding: 5px 60px;border-radius: 0 15px 15px 0px;">Amenities</span>
+      </div>
+      
+      </div>
+      <div class="container">
+        <div class="amenities-row m-4 mt-4 d-flex flex-wrap gap-3 justify-content-between align-items-center">
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/1.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Meditation <br> Hall</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/2.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Saatvik <br> Meal</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/3.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Washing <br> Machine</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/4.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">Comfortable <br> AC rooms</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/5.png" alt="Meditation Hall" ></div>
+          <small id="sourcecode-semibold">High Speed <br> Wi-Fi</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/color/6.png" alt="Meditation Hall"></div>
+          <small id="sourcecode-semibold">Peaceful <br> Environment</small>
+        </div>
+      </div>
+
+      <!-- CTAs -->
+      <div  class="mt-3  d-flex justify-content-end gap-4">
+        <a href="#" id="sourcecode-medium" class="btn btn-sm" style="background:var(--cta-green);color:#fff;border-radius:20px;padding:8px 18px;">WhatsApp</a>
+        <a href="tel:+919999999999" id="sourcecode-medium" class="btn btn-sm btn-outline-dark" style="border-radius:20px;padding:8px 18px;background: #1b3c53;color: #fff;">Call Us</a>
+      </div>
+      </div>
+     
+</section>
+
+<section id="residencies" class="py-5" style="background: #1b3c53;">
+  <div class="container">
+
+    <!-- Residency - example: Gurugram -->
+    <div class="residency-block mb-5">
+      <div class="d-flex justify-content-between align-items-start mb-3">
+        <div>
+          <h4 id="Merriweather" style="color:#fff;font-weight:700;margin-bottom:4px;">Folk Residency - Noida Sector 130</h4>
+          <div id="manrope" style="color:#fff;">ST 15,Opposite Children Park, Sector 130, Noida, Uttar Pradesh - 201304</div>
+        </div>
+        
+      </div>
+
+      <!-- gallery wrapper -->
+<div class="position-relative">
+  <!-- Prev button -->
+  <button class="gallery-btn prev" data-target="gallery-noida2" aria-label="prev" style="background: #fff;">
+    <i class="fa fa-chevron-left" style="color: #1b3c53;"></i>
+  </button>
+
+  <!-- Gallery container -->
+  <div id="gallery-noida2" class="gallery d-flex gap-3 overflow-hidden no-scrollbar pb-2">
+    
+    <!-- VIDEO ITEM -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <div class="position-relative" >
+        <img src="img/residency/1.png" class="card-img" alt="Video Thumbnail" style="border-color: #fff;">
+        <button class="border-0 bg-transparent btn btn-light p-3 play-video"
+                data-bs-toggle="modal" 
+                data-bs-target="#videoModal"
+                style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);height: 100%;width: 100%;">
+          <img src="img/residency/pause.png" alt="Play" height="60px">
+        </button>
+      </div>
+    </div>
+
+    <!-- IMAGE ITEM 1 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 1"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')" style="border-color: #fff;">
+    </div>
+
+    <!-- IMAGE ITEM 2 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')" style="border-color: #fff;">
+    </div>
+
+    <!-- IMAGE ITEM 3 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')" style="border-color: #fff;">
+    </div>
+    <!-- IMAGE ITEM 4 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/3.png" class="card-img" alt="Residency 2"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/3.png')" style="border-color: #fff;">
+    </div>
+
+    <!-- IMAGE ITEM 5 -->
+    <div class="gallery-item border-0 card p-2" style="background: #1b3c53;">
+      <img src="img/residency/2.png" class="card-img" alt="Residency 3"
+           data-bs-toggle="modal" data-bs-target="#imageModal"
+           onclick="showImage('img/residency/2.png')" style="border-color: #fff;">
+    </div>
+  </div>
+
+  <!-- Next button -->
+  <button class="gallery-btn next" data-target="gallery-noida2" aria-label="next" style="background: #fff;">
+    <i class="fa fa-chevron-right" style="color: #1b3c53;"></i>
+  </button>
+  <div class="d-flex justify-content-end gap-2">
+          <a href="https://maps.app.goo.gl/DRqNBEKbJ5WbSCX67" target="_blank">
+          <button id="sourcecode-bold" class="btn btn-sm" style="background:#fff;color:#1b3c53;border-radius:20px;padding:8px 18px;">Locate Us</button>
+          </a>
+        </div>
+</div>
+      </div>
+  <div class="residency-block mb-5">
+    <!-- amenities -->
+       <div class="col-md-4 mb-3">
+        <span id="#Merriweather" style="background: #fff;color:#1b3c53;margin-top:12px;font-size:34px ;padding: 5px 60px;border-radius: 0 15px 15px 0px;">Amenities</span>
+      </div>
+      
+      </div>
+      <div class="container" id="sourcecode-semibold">
+        <div class="amenities-row m-4 mt-4 d-flex flex-wrap gap-3 justify-content-between align-items-center">
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/1.png" alt="Meditation Hall" ></div>
+          <small id="blue">Meditation <br> Hall</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/2.png" alt="Meditation Hall" ></div>
+          <small id="blue">Saatvik <br> Meal</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/3.png" alt="Meditation Hall" ></div>
+          <small id="blue">Washing <br> Machine</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/4.png" alt="Meditation Hall" ></div>
+          <small id="blue">Comfortable <br> AC rooms</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/5.png" alt="Meditation Hall" ></div>
+          <small id="blue">High Speed <br> Wi-Fi</small>
+        </div>
+        <div class="amenity d-flex flex-column align-items-center text-center" style="width:110px;">
+          <div class="icon-circle m-4"><img src="img/Amenities/white/6.png" alt="Meditation Hall"></div>
+          <small id="blue">Peaceful <br> Environment</small>
+        </div>
+      </div>
+
+      <!-- CTAs -->
+      <div class="mt-3  d-flex justify-content-end gap-4" id="sourcecode-medium">
+        <a href="#" class="btn btn-sm" style="background:var(--cta-green);color:#fff;border-radius:20px;padding:8px 18px;">WhatsApp</a>
+        <a href="tel:+919999999999"  class="btn btn-sm btn-outline-dark" style="border-radius:20px;padding:8px 18px;background: #fff;">Call Us</a>
+      </div>
+      </div>
+     
+</section>
+
+<section class="py-4" >
+  <div class="container text-center" >
+    <div class="d-flex justify-content-center align-items-center gap-4 flex-wrap" id="sourcecode-medium">
+      <p>Live in a sacred atmoshphere.FOLK Residency is perfect <br>
+        place to stay for those who want to live close to their Self, close to their Heart
+      </p>
+    </div>
+
+    <div class="residency-block mb-5">
+      
+      <div class="container">
+        
+        <div class="amenities-row pt-2 m-4 mt-4 d-flex flex-wrap justify-content-center" style="background:#f0f0f0; gap:20px;">
+  <!-- Amenity items -->
+  <div class="amenity d-flex flex-column align-items-center text-center">
+    <div class="icon-circle m-4"><img src="img/badge/1.png" alt="Meditation Hall"></div>
+    <small>Live in a Pristine Environment</small>
+  </div>
+  <div class="amenity d-flex flex-column align-items-center text-center">
+    <div class="icon-circle m-4"><img src="img/badge/2.png" alt="Meditation Hall"></div>
+    <small>Stay with Like-Minded Persons</small>
+  </div>
+  <div class="amenity d-flex flex-column align-items-center text-center">
+    <div class="icon-circle m-4"><img src="img/badge/3.png" alt="Meditation Hall"></div>
+    <small>Keep away from unhealthy habits</small>
+  </div>
+  <div class="amenity d-flex flex-column align-items-center text-center">
+    <div class="icon-circle m-4"><img src="img/badge/4.png" alt="Meditation Hall"></div>
+    <small>Savour Healthy, Nutritious and <br> Delicious Food</small>
+  </div>
+  <div class="amenity d-flex flex-column align-items-center text-center">
+    <div class="icon-circle m-4"><img src="img/badge/5.png" alt="Meditation Hall"></div>
+    <small>Make your Life Meaningful</small>
+  </div>
+</div>
+
+      
+
+      </div>
+
+    </div>
+</section>
+
+<section id="sanctified" class="py-5" style="background:#f0f0f0;">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+        <h3 style="font-family:'Merriweather', serif;color:var(--nav-bg);">Sanctified Mornings</h3>
+        <p style="color:var(--muted);line-height:1.7;">
+          Wake up to the sweet sounds of the sacred instruments every morning at the residency.The potent <br>
+          moments leading to the dawn create a spiritual atmosphere that is highly conducive to a bright day ahead. 
+        </p>
+        <p style="color:var(--muted);line-height:1.7;">
+          Studies show that meditating in the morninghours creates all-round fitness
+        </p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <img src="img/hero/hero-2.png" class="img-fluid rounded" alt="">
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="site-footer text-white">
+  <div class="container py-4">
+    <div class="row g-4 align-items-start">
+
+      <!-- Quick Links -->
+      <div class="col-lg-3 col-md-6">
+        <h6 class="footer-title">QUICK LINKS</h6>
+        <ul class="list-unstyled footer-links mb-0">
+          <li><a href="#">Social Initiatives</a></li>
+          <li><a href="#">HKM Gurugram</a></li>
+          <li><a href="#">Donate Now</a></li>
+          <li><a href="#">LIVE Darshan</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Temple Schedule</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Refund Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Sitemap</a></li>
+        </ul>
+      </div>
+
+      <!-- Center: Logo + short text + socials -->
+      <div class="col-lg-6 col-md-6 text-center">
+        <img src="img/header/logo/logo-vrindavan.png" alt="logo" class="footer-logo mb-2">
+        
+        <h3 class="footer-desc mb-2">Social Media</h3>
+        <div class="d-flex justify-content-center gap-2 mb-2">
+          
+          <a class="social-icon" href="#"><i class="fab fa-instagram"></i></a>
+          <a class="social-icon" href="#"><i class="fab fa-facebook-f"></i></a>
+          <a class="social-icon" href="#"><i class="fab fa-twitter"></i></a>
+          <a class="social-icon" href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+
+        <p class="small  mb-0">Copyright ©</span> Vrindavan Chandrodaya Mandir Trust.</p>
+        <p class="small mb-0">All rights reserved</p>
+      </div>
+
+      <!-- Right: CONTACT US + Address + Guesthouse bookings -->
+      <div class="col-lg-3 col-md-12">
+        <div class="contact-block ">
+          <h5 class="contact-title">CONTACT US</h5>
+
+          <p class="contact-line mb-3">
+            <i class="fa fa-phone me-2" aria-hidden="true"></i>
+            <a href="tel:+917725977260">77259 77260</a> |
+            <a href="tel:+918585850033">858585 0033</a>
+          </p>
+
+          <p class="contact-line mb-3">
+            <i class="fa fa-envelope me-2" aria-hidden="true"></i>
+            <a href="mailto:helpdesk@vcm.org.in">helpdesk@vcm.org.in</a>
+          </p>
+
+          <p class="contact-line mb-3">
+            <i class="fa fa-map-marker-alt me-2" aria-hidden="true"></i>
+            Vrindavan Chandrodaya Mandir<br>
+            Bhaktivedanta Swami Marg,<br>
+            Vrindavan, Mathura Dist., <br>
+             UP - 281121
+          </p>
+
+          <hr class="footer-divider">
+
+          <h6 class="booking-title mt-3">FOR GUESTHOUSE <br> BOOKINGS</h6>
+          <p class="contact-line mb-4">
+            <i class="fa fa-phone me-2" aria-hidden="true"></i>
+            <a href="tel:+917217011697">+91 72170 11697</a>
+          </p>
+          <p class="contact-line mb-0">
+            <i class="fa fa-envelope me-2" aria-hidden="true"></i>
+            <a href="mailto:vcm.guesthouse@vcm.org.in">vcm.guesthouse@vcm.org.in</a>
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+  <!-- JS: Bootstrap bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Small helper JS (gallery scroll, play modal) - final script appended by Step 7 -->
+   <script>
+    const galleryBtns = document.querySelectorAll('.gallery-btn');
+
+galleryBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    const galleryId = btn.getAttribute('data-target');
+    const gallery = document.getElementById(galleryId);
+    const scrollAmount = 200; // adjust scroll per click
+
+    if (btn.classList.contains('next')) {
+      gallery.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+    } else {
+      gallery.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+    }
+  });
+});
+
+
+    function showImage(src) {
+    document.getElementById("modalImage").src = src;
+  }
+    // Gallery scroll buttons (keeps your previous behavior)
+    document.querySelectorAll('.gallery-btn').forEach(btn=>{
+      btn.addEventListener('click', e=>{
+        const targetId = btn.getAttribute('data-target');
+        const gallery = document.getElementById(targetId);
+        if(!gallery) return;
+        const card = gallery.querySelector('.gallery-item');
+        const gap = parseInt(getComputedStyle(gallery).gap || 16);
+        const scrollAmount = (card?.getBoundingClientRect().width || 280) + gap;
+        if(btn.classList.contains('next')){
+          gallery.scrollBy({ left: scrollAmount, behavior:'smooth' });
+        } else {
+          gallery.scrollBy({ left: -scrollAmount, behavior:'smooth' });
+        }
+      });
+    });
+
+    // Setup image modal lightbox
+    (function(){
+      // collect all gallery images (exclude those that you might want to be video triggers)
+      const allImgs = Array.from(document.querySelectorAll('.gallery .gallery-item img.card-img'));
+      // Filter out gallery-items that contain a .play-video button (we assume those open the video modal)
+      const galleryImages = allImgs.filter(img => !img.closest('.gallery-item').querySelector('.play-video'));
+
+      // assign data-index dynamically
+      galleryImages.forEach((img, idx) => img.dataset.gindex = idx);
+
+      const modalEl = document.getElementById('imageModal');
+      const modal = new bootstrap.Modal(modalEl);
+      const modalImage = document.getElementById('modalImage');
+      let currentIndex = 0;
+
+      function showImage(index){
+        const img = galleryImages[index];
+        if(!img) return;
+        modalImage.src = img.src;
+        currentIndex = index;
+        modal.show();
+      }
+
+      // click images
+      galleryImages.forEach(img => {
+        img.style.cursor = 'pointer';
+        img.addEventListener('click', (e) => {
+          const idx = parseInt(e.currentTarget.dataset.gindex,10);
+          showImage(idx);
+        });
+      });
+
+      document.getElementById('modalPrev').addEventListener('click', ()=> {
+        const next = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+        showImage(next);
+      });
+      document.getElementById('modalNext').addEventListener('click', ()=> {
+        const next = (currentIndex + 1) % galleryImages.length;
+        showImage(next);
+      });
+
+      // keyboard navigation when modal is open
+      document.addEventListener('keydown', (e)=>{
+        if(!modalEl.classList.contains('show')) return;
+        if(e.key === 'ArrowLeft') {
+          const prev = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+          showImage(prev);
+        } else if(e.key === 'ArrowRight') {
+          const next = (currentIndex + 1) % galleryImages.length;
+          showImage(next);
+        } else if(e.key === 'Escape') {
+          modal.hide();
+        }
+      });
+
+    })();
+  </script>
+
+</body>
+</html>
